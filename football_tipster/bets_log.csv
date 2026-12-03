@@ -509,6 +509,6 @@ ACC:564750+559625,2026-11-22,Real Racing Club de Santander / Paris FC,(2-leg acc
 558512,2026-11-29,AS Roma,AC Monza,SA,Combo,Home Win + Over 2.5,0.698,1.61,7.7,W,0.610,0,0.895,0.316,0.820,4.329,v2,5
 558517,2026-11-29,Udinese Calcio,ACF Fiorentina,SA,Over/Under,Over 2.5,0.562,2.00,6.2,L,-1.000,0,0.000,0.211,-0.297,3.087,v2,3
 ACC:565871+558512,2026-11-29,TSG 1899 Hoffenheim / AS Roma,(2-leg acca),MULTI,AccaCross,TSG 1899 Hoffenheim: Over 2.5 @1.27 + AS Roma: Over 2.5 @1.31,0.710,1.66,10.9,W,0.664,0,,,,,v2,7
-560663,2026-12-02,Liverpool FC,Sunderland AFC,PL,Over/Under,Under 3.5,0.674,1.63,6.0,,,0,0.842,0.105,0.500,2.839,v2,4
-560664,2026-12-02,Hull City AFC,Nottingham Forest FC,PL,Over/Under,Under 2.5,0.545,1.91,2.1,,,0,0.579,0.263,0.397,2.634,v2,1
-560670,2026-12-02,Newcastle United FC,Manchester United FC,PL,Over/Under,Under 3.5,0.611,1.68,1.6,,,0,0.421,0.053,0.153,2.768,v2,1
+560663,2026-12-02,Liverpool FC,Sunderland AFC,PL,Over/Under,Under 3.5,0.674,1.63,6.0,W,0.630,0,0.842,0.105,0.500,2.839,v2,4
+560664,2026-12-02,Hull City AFC,Nottingham Forest FC,PL,Over/Under,Under 2.5,0.545,1.91,2.1,,,1,0.579,0.263,0.397,2.634,v2,1
+560670,2026-12-02,Newcastle United FC,Manchester United FC,PL,Over/Under,Under 3.5,0.611,1.68,1.6,W,0.680,0,0.421,0.053,0.153,2.768,v2,1
