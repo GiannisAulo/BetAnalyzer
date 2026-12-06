@@ -512,6 +512,9 @@ ACC:565871+558512,2026-11-29,TSG 1899 Hoffenheim / AS Roma,(2-leg acca),MULTI,Ac
 560663,2026-12-02,Liverpool FC,Sunderland AFC,PL,Over/Under,Under 3.5,0.674,1.63,6.0,W,0.630,0,0.842,0.105,0.500,2.839,v2,4
 560664,2026-12-02,Hull City AFC,Nottingham Forest FC,PL,Over/Under,Under 2.5,0.545,1.91,2.1,W,0.910,1,0.579,0.263,0.397,2.634,v2,1
 560670,2026-12-02,Newcastle United FC,Manchester United FC,PL,Over/Under,Under 3.5,0.611,1.68,1.6,W,0.680,0,0.421,0.053,0.153,2.768,v2,1
-559611,2026-12-05,Paris FC,Le Mans FC,FL1,Combo,Home Win + Over 2.5,0.577,2.49,17.5,,,0,0.941,0.294,0.540,4.248,v2,7
-560673,2026-12-05,Manchester United FC,Coventry City FC,PL,Combo,Home Win + Over 2.5,0.537,2.35,11.2,,,0,0.053,0.316,0.157,4.045,v2,5
-560679,2026-12-05,Aston Villa FC,Crystal Palace FC,PL,Over/Under,Over 2.5,0.692,1.67,9.4,,,0,0.421,0.000,0.630,3.852,v2,6
+559611,2026-12-05,Paris FC,Le Mans FC,FL1,Combo,Home Win + Over 2.5,0.577,2.49,17.5,L,-1.000,0,0.941,0.294,0.540,4.248,v2,7
+560673,2026-12-05,Manchester United FC,Coventry City FC,PL,Combo,Home Win + Over 2.5,0.537,2.35,11.2,,,1,0.053,0.316,0.157,4.045,v2,5
+560679,2026-12-05,Aston Villa FC,Crystal Palace FC,PL,Over/Under,Over 2.5,0.692,1.67,9.4,W,0.670,0,0.421,0.000,0.630,3.852,v2,6
+558504,2026-12-06,SS Lazio,Atalanta BC,SA,Over/Under,Under 3.5,0.637,1.79,7.8,,,0,1.000,0.526,0.353,2.734,v2,4
+558500,2026-12-06,Juventus FC,Udinese Calcio,SA,Over/Under,Under 2.5,0.586,1.85,4.5,,,0,0.632,0.158,0.523,2.195,v2,2
+567371,2026-12-06,Rio Ave FC,Casa Pia AC,PPL,Over/Under,Under 2.5,0.559,1.84,1.6,,,0,0.059,0.176,-0.320,2.295,v2,1
