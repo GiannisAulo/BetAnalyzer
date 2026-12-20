@@ -527,6 +527,10 @@ ACC:565871+558512,2026-11-29,TSG 1899 Hoffenheim / AS Roma,(2-leg acca),MULTI,Ac
 ACC:564787+565885,2026-12-13,Club Atlético de Madrid / SV Werder Bremen,(2-leg acca),MULTI,AccaCross,Club Atlético de Madrid: Under 3.5 @1.44 + SV Werder Bremen: Over 2.5 @1.39,0.583,2.00,8.3,L,-1.000,0,,,,,v2,4
 558496,2026-12-14,Juventus FC,AC Monza,SA,Combo,Home Win + Over 2.5,0.595,2.53,20.1,L,-1.000,1,0.684,0.316,0.800,3.807,v2,8
 558486,2026-12-18,US Lecce,FC Internazionale Milano,SA,Over/Under,Under 3.5,0.566,1.83,2.0,L,-1.000,0,0.263,0.947,-0.263,2.961,v2,1
-560696,2026-12-19,Manchester City FC,Hull City AFC,PL,Over/Under,Under 3.5,0.575,1.83,2.9,,,0,0.947,0.737,-0.050,2.864,v2,2
-558481,2026-12-19,AS Roma,Juventus FC,SA,Over/Under,Over 2.5,0.595,1.76,2.7,,,0,0.842,0.684,0.563,3.104,v2,2
-565896,2026-12-19,Bayer 04 Leverkusen,Eintracht Frankfurt,BL1,Combo,Home Win + Over 2.5,0.569,1.83,2.4,,,0,0.882,0.706,0.517,4.130,v2,1
+560696,2026-12-19,Manchester City FC,Hull City AFC,PL,Over/Under,Under 3.5,0.575,1.83,2.9,W,0.830,0,0.947,0.737,-0.050,2.864,v2,2
+558481,2026-12-19,AS Roma,Juventus FC,SA,Over/Under,Over 2.5,0.595,1.76,2.7,W,0.760,0,0.842,0.684,0.563,3.104,v2,2
+565896,2026-12-19,Bayer 04 Leverkusen,Eintracht Frankfurt,BL1,Combo,Home Win + Over 2.5,0.569,1.83,2.4,W,0.830,0,0.882,0.706,0.517,4.130,v2,1
+560699,2026-12-20,Arsenal FC,Manchester United FC,PL,Combo,Home Win + Over 2.5,0.596,2.04,10.7,,,0,1.000,0.053,0.513,4.239,v2,5
+558488,2026-12-20,Venezia FC,AC Monza,SA,Over/Under,Under 2.5,0.541,2.12,6.9,,,0,0.105,0.316,0.353,1.984,v2,3
+567389,2026-12-20,CD Santa Clara,Vitória SC,PPL,Over/Under,Under 2.5,0.604,1.72,2.3,,,0,0.824,0.294,0.140,1.605,v2,1
+ACC:560699+558483,2026-12-20,Arsenal FC / Atalanta BC,(2-leg acca),MULTI,AccaCross,Arsenal FC: Home Win @1.41 + Atalanta BC: Over 2.5 @1.42,0.580,2.00,8.0,,,0,,,,,v2,4
